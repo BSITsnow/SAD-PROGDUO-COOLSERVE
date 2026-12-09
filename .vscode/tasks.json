@@ -1,0 +1,12 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run CoolServe",
+      "type": "shell",
+      "command": "javac -encoding UTF-8 -d out src/coolserve/*.java; java -cp out coolserve.Server 8080",
+      "problemMatcher": [],
+      "group": { "kind": "build", "isDefault": true }
+    }
+  ]
+}
