@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CoolServe (Java edition)
 **An Integrated Sales, Inventory, and Service Job Order Management System** for 3MI Airconditioning System Services — Group PROGDUO.
 
@@ -58,3 +59,6 @@ The look follows the UI/UX chapter of the SAD (Section 6.4): navy sidebar with a
 - Schedule-conflict rule: a technician is flagged if already assigned to an active job within 2 hours on the same date (`JOB_HOURS` in `Server.java`).
 - Selling a completed job does not deduct materials again; they were deducted when the technician completed the job.
 - Smoke-tested with a scripted run: login, lockout, requests, conflict check, job completion, stock deduction, billing, payments, inventory, reports, role access, CSRF, SQL-injection-style input, and script injection.
+=======
+# SAD-PROGDUO-COOLSERVE
+>>>>>>> b347b06ad8e7766560aee48e710b3ced31b5699f
